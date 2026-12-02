@@ -1,0 +1,16 @@
+biblioteca\controller\LivroController.class
+biblioteca\model\Livro.class
+biblioteca\view\LivroView$Campos.class
+biblioteca\view\LoginView.class
+biblioteca\view\LivroView.class
+biblioteca\dao\UsuarioDAO.class
+biblioteca\controller\LoginController.class
+biblioteca\Main.class
+biblioteca\seguranca\Senha.class
+biblioteca\view\LivroView$1.class
+biblioteca\controller\LivroController$Operacao.class
+biblioteca\factory\ConnectionFactory.class
+biblioteca\model\Usuario.class
+biblioteca\dao\LivroDAO.class
+biblioteca\view\MenuPrincipalView.class
+biblioteca\database\DatabaseConnection.class
